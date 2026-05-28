@@ -1,0 +1,14 @@
+[theme]
+# India Macro Pulse — Institutional dark theme
+primaryColor = "#00C8FF"
+backgroundColor = "#05070B"
+secondaryBackgroundColor = "#0B1118"
+textColor = "#D6E2F0"
+font = "sans serif"
+
+[server]
+# Required for Streamlit Cloud
+maxUploadSize = 10
+
+[browser]
+gatherUsageStats = false
