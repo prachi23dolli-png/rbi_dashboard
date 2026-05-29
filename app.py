@@ -37,10 +37,14 @@ from modules.inr_stress     import calculate_inr_stress
 from modules.retail_impact  import calculate_retail_impact
 from modules.signals        import generate_signals
 from modules.charts         import (
-    chart_usdinr, chart_dxy, chart_brent, chart_nifty,
-    chart_liquidity_score, chart_inr_stress_score,
-    chart_rbi_liquidity_corridor, chart_net_liquidity_trend,     
-    chart_yearly_liquidity_overview,
+    chart_usdinr, 
+    chart_dxy, 
+    chart_brent, 
+    chart_nifty,
+    chart_liquidity_score, 
+    chart_inr_stress_score,
+    chart_rbi_liquidity_corridor, 
+    chart_net_liquidity_trend,     
     chart_inr_component_radar,
 )
 from modules.fii_dii import get_fii_dii_data
@@ -422,6 +426,7 @@ col_ops, col_trend = st.columns([1, 1.3])
 injection_keys = [
     "repo",
     "vrr",
+    "msf"
     "omo_purchase",
 ]
 

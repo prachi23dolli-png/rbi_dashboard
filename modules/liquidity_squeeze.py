@@ -142,20 +142,37 @@ def calculate_squeeze(
 # =====================================================
 
 def liquidity_squeeze_probability(
+
     liquidity_score,
+
     dxy,
+
     brent,
+
     inr_stress,
-    india_10y
+
+    india_10y,
+
+    fii_flow_score,
+
 ):
     """
     Wrapper for Streamlit app compatibility.
     """
 
     return calculate_squeeze(
+
         liquidity_score=liquidity_score,
+
+        india_10y=india_10y,
+
         dxy=dxy,
+
         brent=brent,
-        inr_stress=inr_stress,
-        india_10y=india_10y
+
+        inr_stress_score=inr_stress,
+
+        fii_flow_score=fii_flow_score,
+
     )
+
